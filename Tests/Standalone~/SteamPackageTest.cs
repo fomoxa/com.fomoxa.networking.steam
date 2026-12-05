@@ -28,7 +28,7 @@ namespace Fomoxa.Networking.Steam.Tests
         {
             var thrown = Assert.Throws<InvalidOperationException>(() => SteamPackage.CheckCore("0.3.3"));
 
-            Assert.That(thrown.Message, Is.EqualTo("com.fomoxa.networking.steam needs com.fomoxa.networking 0.7.0; the project has 0.3.3"));
+            Assert.That(thrown.Message, Is.EqualTo("com.fomoxa.networking.steam needs com.fomoxa.networking 0.8.0; the project has 0.3.3"));
         }
     }
 }
