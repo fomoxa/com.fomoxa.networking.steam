@@ -4,7 +4,7 @@ namespace Fomoxa.Networking.Steam
 {
     public static class SteamPackage
     {
-        public const string CoreVersion = "0.11.1";
+        public const string CoreVersion = "0.11.2";
 
         internal static void CheckCore(string projectCore)
         {
